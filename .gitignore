@@ -1,0 +1,20 @@
+
+backend/.env
+backend/.venv/
+frontend/node_modules/
+
+# Environment secrets
+backend/.env
+
+# Runtime databases
+backend/app/api/checkpoints.db
+backend/app/rag/chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Upload/runtime files
+backend/uploads/

@@ -1,0 +1,2 @@
+# Application dependencies are installed from requirements.txt first.
+pytest>=8.0,<9.0
